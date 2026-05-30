@@ -1,4 +1,4 @@
-# Nepal Tax Calculator 2083/84 (FY 2026/27)
+# Salary Tax Calculator 2083/84 (FY 2026/27)
 
 नेपाल आयकर क्यालकुलेटर — A free, accurate, and interactive tax calculator for Nepal's new FY 2083/84 (2026/27) tax regime. No data is stored or sent to any server — all calculations happen in your browser.
 
